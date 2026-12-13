@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# NEXORA - Raw API data
+data/raw/
