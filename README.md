@@ -1,7 +1,5 @@
 # NEXORA — Job Market Intelligence Platform
 
-**Turning Job Market Data into Career Intelligence.**
-
 NEXORA is an end-to-end data-driven job market intelligence platform designed to analyze employment trends, identify in-demand technical skills, and help individuals make informed career decisions.
 
 The platform processes job posting data to uncover insights into industry requirements, skill demand, experience expectations, and emerging career opportunities. It aims to bridge the gap between the skills individuals possess and the skills employers are actively looking for.
@@ -15,7 +13,7 @@ The platform processes job posting data to uncover insights into industry requir
 - Generate data-driven career and skill-learning recommendations.
 - Experiment with predictive analytics for salary estimation and skill-demand trends.
 
-## 🚀 Core Modules
+## Core Modules
 
 ### 1. Job Market Intelligence
 Analyze job posting data to identify:
