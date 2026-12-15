@@ -64,11 +64,11 @@ Predictions will only be presented when sufficient relevant data is available.
 | Containerization | Docker |
 | Version Control | Git, GitHub |
 
-## ⚙️ System Architecture
+##  System Architecture
 
 Job Data Sources → Data Ingestion → Raw Data Storage → Data Cleaning & Deduplication → Skill Extraction → PostgreSQL → SQL Analytics & Redis → FastAPI → Streamlit Dashboard
 
-## 📊 Data & Methodology
+##  Data & Methodology
 
 NEXORA will use legally accessible job-market datasets and APIs.
 
