@@ -4,7 +4,7 @@ NEXORA is an end-to-end data-driven job market intelligence platform designed to
 
 The platform processes job posting data to uncover insights into industry requirements, skill demand, experience expectations, and emerging career opportunities. It aims to bridge the gap between the skills individuals possess and the skills employers are actively looking for.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Analyze job market trends across different roles, companies, and locations.
 - Identify the most in-demand technical and professional skills.
