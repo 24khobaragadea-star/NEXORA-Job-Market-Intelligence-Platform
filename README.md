@@ -49,7 +49,7 @@ An experimental module exploring data-driven predictions.
 
 Predictions will only be presented when sufficient relevant data is available.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Category | Technologies |
 |---|---|
