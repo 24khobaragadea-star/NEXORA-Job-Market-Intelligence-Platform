@@ -80,13 +80,13 @@ The processing pipeline will focus on:
 - Measurement of skill-extraction precision and recall.
 - Historical snapshots for tracking changes in demand.
 
-## 🔬 Project Approach
+##  Project Approach
 
 The platform combines data engineering, SQL analytics, backend development, and applied machine learning.
 
 Rather than relying entirely on machine learning, NEXORA uses market-derived statistics and transparent rule-based recommendations wherever they are more appropriate.
 
-## ⚠️ Limitations
+##  Limitations
 
 - Job-market insights depend on the coverage and quality of available data sources.
 - Salary analysis may be limited by missing or inconsistent salary information.
