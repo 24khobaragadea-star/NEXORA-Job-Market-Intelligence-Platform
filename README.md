@@ -95,7 +95,7 @@ Rather than relying entirely on machine learning, NEXORA uses market-derived sta
 
 These limitations will be documented and evaluated as the project develops.
 
-## 📌 Project Status
+##  Project Status
 
 **Currently in development.**
 
